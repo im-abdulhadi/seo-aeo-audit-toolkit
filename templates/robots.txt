@@ -1,0 +1,18 @@
+# Production robots.txt template
+# Replace https://example.com with your canonical domain.
+
+User-agent: *
+Allow: /
+
+# Optional: disallow internal/private utility routes
+Disallow: /admin/
+Disallow: /api/private/
+
+# AI Search Crawlers (allow if you want citations in AI answers)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
