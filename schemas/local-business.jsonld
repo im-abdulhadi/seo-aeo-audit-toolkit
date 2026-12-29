@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Your Business Name",
+  "url": "https://example.com/",
+  "telephone": "+61-400-000-000",
+  "image": "https://example.com/images/cover.jpg",
+  "priceRange": "$$",
+  "description": "Concise summary of your core service and target area.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Example Street",
+    "addressLocality": "Sydney",
+    "addressRegion": "NSW",
+    "postalCode": "2000",
+    "addressCountry": "AU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -33.8688,
+    "longitude": 151.2093
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Sydney"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/your-business/",
+    "https://www.instagram.com/your-business/"
+  ]
+}
