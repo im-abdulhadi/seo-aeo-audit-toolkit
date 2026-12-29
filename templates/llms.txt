@@ -1,0 +1,14 @@
+# Your Site Name
+
+> One-sentence factual summary of what your site or business provides, who it serves, and your primary location or market.
+
+## Key Pages
+- [Home](https://example.com/): Core services, overview, and contact details.
+- [Services](https://example.com/services/): Detailed breakdown of services offered and areas served.
+- [Pricing / Estimator](https://example.com/pricing/): Transparent rates, quotes, or booking information.
+- [About](https://example.com/about/): Team background, credentials, and verifiable experience.
+- [Contact](https://example.com/contact/): Phone, email, hours, and booking links.
+
+## Helpful Resources
+- [FAQ](https://example.com/faq/): Direct answers to common customer questions.
+- [Sitemap](https://example.com/sitemap.xml): Full XML sitemap of indexable pages.
