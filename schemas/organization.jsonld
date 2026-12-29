@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Your Organization Name",
+  "url": "https://example.com/",
+  "logo": "https://example.com/images/logo.png",
+  "description": "Clear one-sentence summary of what your organization builds or delivers.",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+61-400-000-000",
+      "contactType": "customer service",
+      "areaServed": "AU",
+      "availableLanguage": ["English"]
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/your-organization/",
+    "https://github.com/your-organization"
+  ]
+}
