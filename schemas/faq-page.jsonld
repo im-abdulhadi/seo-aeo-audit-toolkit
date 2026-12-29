@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How can I book a service online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visit our booking page, enter your pickup details and preferred time, and confirm your request to receive instant confirmation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve Greater Sydney and surrounding suburbs, including airport transfers and pre-booked group trips."
+      }
+    }
+  ]
+}
